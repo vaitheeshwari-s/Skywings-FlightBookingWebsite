@@ -1,0 +1,52 @@
+body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      background:linear-gradient(to right,rgb(87, 13, 205),rgba(87, 13, 205, 0.764));
+      background-position: cover;
+    }
+
+    .auth-box {
+      background: white;
+      padding: 40px;
+      width: 350px;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+
+    .auth-box h2 {
+      margin-bottom: 25px;
+      color: rgb(87, 13, 205);
+    }
+
+    .auth-box input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .auth-box button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      background: rgb(87, 13, 205);
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .auth-box a {
+      display: block;
+      margin-top: 15px;
+      font-size: 13px;
+      text-decoration: none;
+      color: #555;
+    }
